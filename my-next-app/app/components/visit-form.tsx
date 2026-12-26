@@ -7,7 +7,7 @@ import { VisitPageShell } from "@/app/components/visit-page-shell";
 import { useDemoSession } from "@/app/lib/demo-session";
 import { createVisit, getVisit, updateVisit } from "@/app/lib/visit-api";
 import { type VisitInput, type VisitStatus } from "@/app/lib/visit-types";
- 
+
 const emptyVisit: VisitInput = {
   patientName: "",
   patientId: "",
